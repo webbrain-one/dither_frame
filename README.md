@@ -1,3 +1,5 @@
+
+
 # Dither Frame
 ## プロジェクト概要
 本プロジェクトは、Flask を用いた Web インターフェース経由で、ユーザーがアップロードした画像を電子ペーパーに表示するシステムです。
@@ -40,7 +42,7 @@ waveshareteam/e-paper repositoryの[E-paper_Separate_Program/13.3inch_e-Paper_E/
 
 次に本レポジトリ直下に仮想環境を作成し、必要なPythonパッケージをインストールします
 ```sh
-$ cd ./dither_frame
+$ cd .
 $ python3 -m venv .venv
 $ source .venv/bin/activate
 $ pip install pillow flask
